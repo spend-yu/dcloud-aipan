@@ -29,7 +29,7 @@ public class AmazonS3Config {
      * @return
      */
     @Bean(name = "amazonS3Clent")
-    public AmazonS3 getClient(){
+    public AmazonS3Client getClient(){
 
         //创建客户端配置
         ClientConfiguration config = new ClientConfiguration();
@@ -55,7 +55,7 @@ public class AmazonS3Config {
         );
 
         //使用以上配置并返回S3客户端
-        return AmazonS3ClientBuilder.standard()
+        return (AmazonS3Client) AmazonS3ClientBuilder.standard()
                 .withClientConfiguration(config)
                 .withCredentials(new AWSStaticCredentialsProvider(awsCredentials))
                 .withEndpointConfiguration(endpointConfiguration)
