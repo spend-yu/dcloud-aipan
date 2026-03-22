@@ -5,6 +5,7 @@ import com.alibaba.fastjson2.JSON;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import net.xdclass.dcloud_aipan.enums.BizCodeEnum;
 
 @Data
 @AllArgsConstructor
