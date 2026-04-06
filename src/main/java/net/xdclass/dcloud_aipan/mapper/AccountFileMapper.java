@@ -3,6 +3,8 @@ package net.xdclass.dcloud_aipan.mapper;
 import net.xdclass.dcloud_aipan.model.AccountFileDO;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 
+import java.util.List;
+
 /**
  * <p>
  * 用户文件表 Mapper 接口
@@ -13,4 +15,5 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
  */
 public interface AccountFileMapper extends BaseMapper<AccountFileDO> {
 
+    void insertFileBatch(List<AccountFileDO> newAccountFileDOList);
 }
